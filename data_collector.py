@@ -474,7 +474,9 @@ class MarketDataCollector:
 
 
 if __name__ == "__main__":
+    # Парсинг отключён, датасет и БД уже собраны:
     #collector = MarketDataCollector()
     #dataset = collector.build_dataset()
     #print(f"\nДатасет сохранён: {collector.output_file}")
     #collector.print_report_tables(dataset)
+    pass
